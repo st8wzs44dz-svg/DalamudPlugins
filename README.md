@@ -19,4 +19,4 @@ https://raw.githubusercontent.com/st8wzs44dz-svg/DalamudPlugins/main/pluginmaste
 
 | 插件名 | 版本 | API Level | 简介 | 仓库 |
 | :--- | :--- | :--- | :--- | :--- |
-| **FElvUI** | `1.0.0.0` | `15` | 原生游戏 UI 层现代界面重绘插件（咏唱条 / 玩家·目标·焦点血条 / 小队列表 / 仇恨列表 / 6 套现代全局主题），命令 `/felvui` | [FElvUI](https://github.com/st8wzs44dz-svg/FElvUI) |
+| **FElvUI** | `1.1.0.0` | `15` | 原生游戏 UI 层现代界面重绘插件（咏唱条 / 玩家·目标·焦点血条 / 小队列表 / 仇恨列表 / 头顶名牌 / 6 套现代全局主题），命令 `/felvui` | [FElvUI](https://github.com/st8wzs44dz-svg/FElvUI) |
