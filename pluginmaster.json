@@ -10,14 +10,14 @@
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "DownloadCount": 0,
-    "LastUpdate": 1797949490,
+    "LastUpdate": 1797949868,
     "DownloadLinkInstall": "https://github.com/st8wzs44dz-svg/FElvUI/releases/download/v2.0.1/FElvUI.zip",
     "DownloadLinkUpdate": "https://github.com/st8wzs44dz-svg/FElvUI/releases/download/v2.0.1/FElvUI.zip",
     "DownloadLinkTesting": "https://github.com/st8wzs44dz-svg/FElvUI/releases/download/v2.0.1/FElvUI.zip",
     "RepoUrl": "https://github.com/st8wzs44dz-svg/FElvUI",
     "IconUrl": "https://raw.githubusercontent.com/st8wzs44dz-svg/FElvUI/main/images/icon.png",
     "ImageUrls": [
-      "https://raw.githubusercontent.com/st8wzs44dz-svg/FElvUI/main/images/banner.png"
+      "https://raw.githubusercontent.com/st8wzs44dz-svg/FElvUI/main/images/image1.png"
     ],
     "LoadRequiredState": 0,
     "LoadSync": true,
